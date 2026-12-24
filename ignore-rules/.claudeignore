@@ -147,6 +147,7 @@ playwright-report/
 **/database/icapos_dev/**
 **/database/visculo-db/**
 **/database/visculo-db-dev/**
+**/DataGripProjects/**
 *.sql
 *.sql.gz
 *.dump
