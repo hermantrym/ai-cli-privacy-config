@@ -126,6 +126,7 @@
       "read_file(~/src/database/icapos_dev/**)",
       "read_file(~/src/database/visculo-db/**)",
       "read_file(~/src/database/visculo-db-dev/**)",
+      "read_file(~/src/DataGripProjects/**)",
       "command(env)",
       "command(printenv*)",
       "command(export -p)",
