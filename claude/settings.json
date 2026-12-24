@@ -63,6 +63,7 @@
       "Read(~/src/database/icapos_dev/**)",
       "Read(~/src/database/visculo-db/**)",
       "Read(~/src/database/visculo-db-dev/**)",
+      "Read(~/src/DataGripProjects/**)",
       "Edit(**/.env*)",
       "Edit(**/secrets.*)",
       "Edit(~/.ssh/**)",
